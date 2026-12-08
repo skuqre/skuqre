@@ -63,4 +63,3 @@ The first iteration of Rebuild Anisé. The Bot was made with Python, using Disna
 ## 🛂 Contact
 
 - **Discord**: `skuqre` (privacy options viable)
-- **Reddit**: [`u/ANISNO1`](https://reddit.com/u/ANISNO1/)
